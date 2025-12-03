@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">kotlin_h1</string>
+    <string name="error_message">Ошибка загрузки данных</string>
+    <string name="retry_button">Повторить</string>
+    <string name="loading_message">Загрузка…</string>
+    <string name="image_notification">Изображение #%1$d</string>
+    <string name="image_description">Изображение</string>
+</resources>
